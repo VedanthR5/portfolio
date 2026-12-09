@@ -1,6 +1,5 @@
 export default {
-  "note": "Research cutoff December 8, 2026. Figures from NVIDIA’s November earnings package are unaudited.",
-  "lede": "On December 4, NVIDIA told investors to stop relying on its prior conclusions about key financial and disclosure controls. Its board had opened an investigation after press reports, and the company was reviewing certain shipments of controlled products in Taiwan. On November 17, its quarterly earnings package had put a number on a growing part of the chipmaker’s business. NVIDIA disclosed up to $118 billion of exposure under guarantees for its customers and partners. [[late-filing|NVIDIA’s late-filing notice]] · [[cnbc-delay|CNBC’s reporting on the delay]] · [[q3-commentary|NVIDIA’s guarantee schedule]]",
+  "lede": "In Pike County, Ohio, the company supplying the chips had to put its name on the deal before the developer would sign the lease. In the [[ohio-guarantee-form|form of guarantee NVIDIA filed in August]], SB Energy agreed to enter the lease, and its power affiliate agreed to sign the electricity and transmission agreements, only if NVIDIA delivered its guarantee.",
   "clip": {
     "title": "Lester Freamon on following the money",
     "description": "Lester Freamon explains how following the money can take an investigation in an unexpected direction. From The Wire, shared by The Wire Stripped.",
@@ -10,17 +9,47 @@ export default {
   "sections": [
     {
       "id": "nvidia-takes-on-customer-risk",
-      "title": "NVIDIA takes on customer risk",
+      "title": "The signature Ohio needed",
       "paragraphs": [
-        "NVIDIA is taking on more of its customers’ risk to sell more chips. It guarantees leases, buys unused cloud capacity and gives some buyers up to a year to pay. Those deals help get data centers built. The filings give investors only a partial view of firm orders and how much cash NVIDIA collects from the customers it supports. The board owes investors answers, particularly after the company withdrew reliance on its prior conclusions about financial-reporting and disclosure controls."
+        "An OpenAI affiliate would rent the facilities and run NVIDIA systems there. If the tenant failed to pay, NVIDIA agreed to protect SB Energy against the gap between a guaranteed minimum and what the developer could recover from a replacement lease or sale. NVIDIA’s [[ohio-8k|August filing]] put the initial cap at $105 billion, with exposure building as facilities become ready for service. OpenAI agreed to reimburse NVIDIA for amounts paid under the agreements, but the [[july-10q|company’s risk disclosures]] say it could struggle to collect promptly or in full. As [[reuters-ohio|Reuters reported]], NVIDIA also announced a $1.5 billion investment in SB Energy itself.",
+        "The arrangement solves a problem for a chipmaker that wants customers to build faster than their access to capital allows. NVIDIA’s [[q3-commentary|finance chief described exactly that constraint]] in November, saying that some cloud providers and AI developers were growing faster than their finances could support. With NVIDIA’s credit behind the Ohio project, the developer gets protection, OpenAI gets a site for its computing capacity, and NVIDIA gets a place for its systems. The chipmaker is taking on part of the risk of creating the market it sells into."
+      ]
+    },
+    {
+      "id": "financing-the-buildout",
+      "title": "When the supplier becomes the buyer",
+      "paragraphs": [
+        "In Ohio, the guarantee protects the developer if the tenant stops paying. At CoreWeave, NVIDIA agreed to become the customer if other buyers left capacity unclaimed. [[coreweave-8k|CoreWeave’s filing]] describes NVIDIA as both a supplier and a shareholder, and says NVIDIA must buy qualifying unsold cloud capacity through April 2032 under an order form with an initial value of $6.3 billion. Delivery and availability determine when that obligation applies. A cloud provider with that promise has a better chance of financing the NVIDIA hardware it needs to get up and running. NVIDIA gets a customer and takes on some of the risk that the customer struggles to fill its own data centers.",
+        "The company described the sequence in its [[q3-commentary|November earnings commentary]]. Under its broader cloud program, partners secure financing to buy the hardware, NVIDIA earns revenue on the sale, and NVIDIA’s commitment to buy capacity takes effect once the equipment is operating and NVIDIA has accepted it. In [[cnbc-neocloud|CNBC’s account of the earnings call]], the financing and acceptance conditions drew questions about when NVIDIA’s support would actually begin. The economics of the program depend on how much compute customers buy after the machines are switched on. The equipment sale arrives earlier.",
+        "Even a customer that buys directly can get time to find the cash. NVIDIA’s [[july-10q|July filing]] says some investment-grade buyers get 90 days to a year to pay. In October, [[q3-commentary|its CFO said]] the timing of Rubin shipments and extended payment terms helped push days sales outstanding to 64, up from 60. Meanwhile, NVIDIA spent $58.1 billion on equity securities in the first nine months of its fiscal year, a little over half its [[q3-commentary|reported free cash flow]]. The spending covers a wider set of companies than the capacity deals. The filings give investors a total for the money going out and no matching account of how much hardware revenue from the customers NVIDIA supports has come back as cash."
+      ],
+      "figures": [
+        {
+          "src": "/blog/nvidia-financing-chip-demand/exhibits/ex04_working_capital_days.png",
+          "width": 1800,
+          "height": 1040,
+          "alt": "Quarterly receivable days reached 64 and inventory days reached 124 in October 2026.",
+          "caption": "Exhibit 4. Receivable days reached 64 in October.",
+          "data": "/blog/nvidia-financing-chip-demand/exhibits/ex04_working_capital_days.csv",
+          "notes": "/blog/nvidia-financing-chip-demand/exhibits/ex04_working_capital_days.notes.md"
+        },
+        {
+          "src": "/blog/nvidia-financing-chip-demand/exhibits/ex05_equity_vs_fcf.png",
+          "width": 1800,
+          "height": 1040,
+          "alt": "Equity purchases as a share of free cash flow increased to 51 percent in the first nine months of FY27.",
+          "caption": "Exhibit 5. Equity purchases reached 51% of reported free cash flow on the FY27 reporting basis.",
+          "data": "/blog/nvidia-financing-chip-demand/exhibits/ex05_equity_vs_fcf.csv",
+          "notes": "/blog/nvidia-financing-chip-demand/exhibits/ex05_equity_vs_fcf.notes.md"
+        }
       ]
     },
     {
       "id": "commitments",
-      "title": "Commitments and maximum guarantee exposure rose by $137.5 billion",
+      "title": "The promises NVIDIA makes",
       "paragraphs": [
-        "We added the disclosed supply and capacity commitments, cloud and uncommenced lease commitments, equity and capital expenditure commitments, neocloud agreements and maximum exposures under guarantees. The total rose from $530.5 billion in July to $668 billion in October. Supply and capacity accounted for $111 billion of the increase. The October total includes $118 billion of maximum guarantee exposure. That is a contingent amount, and the largest guarantee phases in as facilities come online. NVIDIA reported no guarantee payments as of the October-quarter earnings package. The package also introduced $9.5 billion of power and systems credit support without naming the counterparties. The October figures are unaudited. NVIDIA had yet to file the October-quarter 10-Q at the cutoff. [[july-10q|July 10-Q]] · [[q3-commentary|October CFO commentary]]",
-        "The largest line was $390 billion in supply and capacity, equivalent to 4.3 years of trailing cost of revenue. NVIDIA attributed the increase principally to multiyear purchases of memory supply. A single fiscal year, FY28, accounts for $203 billion. Some supplier agreements can be changed before NVIDIA places firm orders, and the company does not disclose how much is subject to those terms. The 4.3× comparison measures the scale of the disclosed commitments against current operations. [[q3-commentary|October CFO commentary]]"
+        "By October, the commitments NVIDIA described in its [[july-10q|July filing]] and [[q3-commentary|November earnings commentary]] added up to $668 billion, up from $530.5 billion three months earlier. The sum includes maximum guarantee exposure as well as what NVIDIA has committed to suppliers, landlords, cloud providers and others. The guarantee portion alone was $118 billion, and NVIDIA said it had made no guarantee payments. The supply commitments accounted for $111 billion of the increase, principally because NVIDIA arranged to buy more memory over several years.",
+        "Those supply agreements give NVIDIA parts for systems it expects to sell over the coming years. Its disclosed supply and capacity commitments reached $390 billion, equivalent to more than four years of cost of revenue at its recent pace. Some of the supplier agreements in the [[july-10q|July commitments note]] can still be changed before firm orders are placed. Even with that flexibility, the company has given investors a far more detailed account of what it has arranged to buy than of what its customers have agreed to buy from it."
       ],
       "figures": [
         {
@@ -45,11 +74,10 @@ export default {
     },
     {
       "id": "the-order-floor",
-      "title": "The $18.8 billion order floor falls apart",
+      "title": "The orders investors can see",
       "paragraphs": [
-        "NVIDIA recorded $15.6 billion in additions related to customer advances in the six months through July. It also recognized $13.0 billion of revenue related to advances during those six months. The $15.6 billion measures activity over the period. Treating all of it as orders that remain to be filled misreads the filing. [[july-10q|July 10-Q, deferred revenue]]",
-        "The other input to the $18.8 billion claim, $3.2 billion of remaining performance obligations, largely overlaps the deferred revenue balance. Add the $244 million of unbilled obligations to $6.412 billion of deferred revenue and the observable, non-overlapping balance is $6.656 billion. Deferred revenue includes amounts related to hardware and software support, licensing and development arrangements. The disclosures leave out some shorter-duration contracts and do not establish that the entire balance is irrevocable. The mismatch with outbound commitments shows how differently the two sides are disclosed. The gap cannot be read as a funding shortfall. [[july-10q|July 10-Q]]",
-        "OpenAI illustrates why a project list cannot fill the gap. A September 2025 letter of intent described at least 10 GW and NVIDIA’s intent to invest up to $100 billion in total as the capacity was deployed. In February 2026, OpenAI announced a $30 billion NVIDIA investment and 5 GW of Rubin-based training and inference capacity. In August it described plans for about 8 GW at an Ohio campus, with the first 800 MW expected to become available in 2028. The Ohio guarantee filing covers an initial 4.25 GW of IT load and gives NVIDIA the option to support more. Those announcements measure different things, and the public documents do not reconcile their overlap. Adding them would turn several announcements about capacity, funding and credit support into an order figure that none of the sources supplies. [[openai-letter|September letter of intent]] · [[openai-february|February announcement]] · [[openai-ohio|OpenAI’s Ohio announcement]] · [[ohio-8k|NVIDIA’s guarantee filing]]"
+        "The best place to look for the other side is the [[july-10q|July filing’s deferred-revenue note]]. NVIDIA recorded $15.6 billion in additions related to customer advances in the preceding six months and recognized $13 billion of revenue related to advances in the same period. Adding the $15.6 billion to the $3.2 billion of remaining performance obligations produces a tempting $18.8 billion. The additions measure activity across six months, and most of the remaining obligations are already counted in deferred revenue. Add the separately disclosed $244 million of unbilled obligations to the $6.412 billion deferred-revenue balance and the visible balance comes to $6.656 billion. It includes items such as support and licensing, and NVIDIA’s obligations table covers contracts longer than a year.",
+        "The Ohio project shows why the gap cannot be closed by adding up announcements. In August, [[openai-ohio|OpenAI described plans for about 8 gigawatts]] at the site, with the first 800 megawatts expected in 2028. NVIDIA’s [[ohio-8k|guarantee covers an initial 4.25 gigawatts]] of computing load. The larger figure describes the campus OpenAI wants to use, and the smaller one describes the facilities NVIDIA initially agreed to back. Both help explain why NVIDIA signed. Neither tells investors what OpenAI owes NVIDIA for chips."
       ],
       "figures": [
         {
@@ -64,53 +92,21 @@ export default {
       ]
     },
     {
-      "id": "financing-the-buildout",
-      "title": "NVIDIA buys capacity from companies it supplies",
-      "paragraphs": [
-        "Reuters reported that NVIDIA paired its Ohio guarantee with a $1.5 billion equity investment in the developer, SB Energy. The guarantee covers certain losses if an OpenAI affiliate fails to pay or defaults following insolvency. The disclosed initial maximum is $105 billion and exposure phases in when buildings are ready for service. OpenAI agreed to reimburse NVIDIA for certain losses. NVIDIA’s own risk disclosure says recovery may be delayed or incomplete. [[reuters-ohio|Reuters on the transaction]] · [[ohio-release|NVIDIA’s transaction filing and release]] · [[july-10q|July 10-Q]]",
-        "CoreWeave’s filing makes the roles explicit. NVIDIA supplies its GPUs and is a shareholder. It also signed an order form with an initial value of $6.3 billion that requires it to buy qualifying unsold cloud capacity through April 2032, subject to delivery, availability and termination provisions. Across NVIDIA’s broader neocloud program, disclosed commitments went from $36 billion to $32 billion. CNBC drew attention to new language spelling out the financing and acceptance conditions. These arrangements can help customers finance the hardware up front and leave NVIDIA exposed to capacity that does not find another buyer. The filings do not give an investor a counterparty-level reconciliation of equipment revenue, NVIDIA’s support and subsequent collections. [[coreweave-8k|CoreWeave’s 8-K]] · [[cnbc-neocloud|CNBC on the revised disclosures]] · [[q3-commentary|October CFO commentary]]",
-        "The cash-flow statements put the change in perspective. In the first nine months of FY27, NVIDIA spent $58.1 billion buying equity securities. That was 51% of the company’s reported free cash flow, or 43% after equity-sale proceeds. An FY27 reporting change limits direct comparison with earlier years, and the purchases include investments whose relationship to hardware orders is undisclosed. Receivable days reached 64, up from 60. The CFO attributed the change to the timing of Rubin shipments and extended payment terms. The July filing says selected investment-grade customers can get 90 days to a year. [[july-10q|July 10-Q]] · [[q3-commentary|October CFO commentary]]"
-      ],
-      "figures": [
-        {
-          "src": "/blog/nvidia-financing-chip-demand/exhibits/ex04_working_capital_days.png",
-          "width": 1800,
-          "height": 1040,
-          "alt": "Quarterly receivable days reached 64 and inventory days reached 124 in October 2026.",
-          "caption": "Exhibit 4. Receivable days reached 64 in the unaudited October quarter.",
-          "data": "/blog/nvidia-financing-chip-demand/exhibits/ex04_working_capital_days.csv",
-          "notes": "/blog/nvidia-financing-chip-demand/exhibits/ex04_working_capital_days.notes.md"
-        },
-        {
-          "src": "/blog/nvidia-financing-chip-demand/exhibits/ex05_equity_vs_fcf.png",
-          "width": 1800,
-          "height": 1040,
-          "alt": "Equity purchases as a share of free cash flow increased to 51 percent in the first nine months of FY27.",
-          "caption": "Exhibit 5. Equity purchases reached 51% of reported free cash flow on the FY27 reporting basis.",
-          "data": "/blog/nvidia-financing-chip-demand/exhibits/ex05_equity_vs_fcf.csv",
-          "notes": "/blog/nvidia-financing-chip-demand/exhibits/ex05_equity_vs_fcf.notes.md"
-        }
-      ]
-    },
-    {
       "id": "china-and-export-enforcement",
-      "title": "The crackdown puts NVIDIA’s sales channels under scrutiny",
+      "title": "Who ends up using the chips",
       "paragraphs": [
-        "On December 8, federal prosecutors unsealed a superseding indictment adding Shuwei “Sam” Shao to the export-control case against Super Micro co-founder Yih-Shyan “Wally” Liaw and former Taiwan office general manager Ruei-Tsang “Steven” Chang. Prosecutors allege that Shao helped finance and procure servers with NVIDIA chips for Singapore-based Megaspeed and its customers in China. Liaw and Chang had been charged in March. A broker separately charged in the March case, Ting-Wei Sun, has pleaded guilty, according to the Justice Department. [[doj-shao|DOJ announcement]] · [[reuters-shao|Reuters on Shao]]",
-        "Two suppliers had already acted on Megaspeed. Super Micro says it blocked the company in February 2025 and denies making it a customer or end user. Commerce investigators asked NVIDIA for sales records in May, and the agencies say NVIDIA put Megaspeed on its no-sell list in June. Prosecutors allege that procurement efforts continued through intermediaries after Super Micro’s hold. Super Micro says it has never been a target of the investigation and says a review it commissioned found its compliance personnel acted in good faith. U.S. Attorney Jamie McDonald told ABC News his office had seen no evidence that NVIDIA was complicit in the scheme it charged. [[doj-commerce|Commerce and Justice chronology]] · [[smci-response|Super Micro’s response]] · [[abc-shao|ABC News interview]]",
-        "On November 23, U.S. regulators added Megaspeed and six other entities across Malaysia, Singapore and Thailand to the Entity List, citing a significant risk of diversion. The rule requires a license for covered transactions involving listed entities and sets a presumption of denial. Reuters reported that Singapore Prime Minister Lawrence Wong said his country would continue its own investigation. In December testimony, Jensen Huang defended NVIDIA’s compliance and said his understanding was that its review found no evidence substantiating the Megaspeed diversion claims. CNBC reported that Huang could not say how many GPUs Megaspeed and its affiliates had purchased. [[entity-list|Entity List rule]] · [[reuters-singapore|Reuters on Singapore’s investigation]] · [[cnbc-testimony|CNBC on Huang’s House testimony]]",
-        "NBC News reported that the Justice Department subpoenaed NVIDIA. A source told NBC that investigators treated NVIDIA as a witness in that probe. NVIDIA told NBC it cooperates with all government requests. Reuters separately reported, citing two people briefed on the matter, that the SEC was examining NVIDIA’s accounting practices. These reports identify different lines of scrutiny. NVIDIA’s own filing supplies the firmest accountability finding. It described weaknesses in senior leadership’s reporting of relationships, escalation of hotline reports and evaluating related-party matters. The company said those weaknesses had caused no misstatement of previously issued financial statements. [[nbc-subpoenas|NBC News]] · [[reuters-sec|Reuters]] · [[late-filing|NVIDIA’s late-filing notice]]",
-        "Licenses and sales have already diverged. In January, U.S. regulators moved qualifying H200 chips from a presumption of denial to case-by-case review for China and Macau. NVIDIA reported in July that Chinese restrictions prevented it from selling all the chips it had licenses to ship, and that it took a $400 million H200 charge in the first half. A November U.S. rule extended license requirements to certain exports to data centers providing significant remote access to advanced computing for entities in specified jurisdictions. The policy question now reaches the cloud customer as well as the chip’s shipping destination. [[january-rule|January rule]] · [[july-10q|July 10-Q]] · [[remote-access|November rule]]",
-        "The group’s China disclosures show the limit of what sales figures can answer. NVIDIA reported $11.05 billion in October-quarter revenue from direct customers headquartered in China or Hong Kong and separately reported $2.4 billion of Data Center Hopper shipments to China. One figure classifies buyers by headquarters. The other covers a product family and shipment destination. Subtracting them cannot identify the destination of the remaining purchases. Management’s $130 billion guidance for the January quarter already assumes zero Data Center compute revenue from China. [[q3-tables|supplemental geography table]] · [[q3-commentary|CFO commentary]]",
-        "The near-term sales risk is in channels outside that zero-China assumption. A license requirement tied to remote access reaches some compute hosted outside China, and restrictions on intermediaries can affect orders booked elsewhere. NVIDIA’s disclosed sales by customer headquarters give investors no way to measure that exposure. The company’s December 4 notice says it is re-evaluating certain shipments of controlled products in Taiwan and the associated accounting and control implications. It gives no shipment value or customer list. [[remote-access|November rule]] · [[late-filing|NVIDIA’s late-filing notice]]"
+        "The name on an invoice leaves a different question unanswered when chips move through a server maker or cloud provider. In February 2025, [[smci-response|Super Micro says it blocked]] a Singapore cloud company called Megaspeed. Commerce investigators [[doj-commerce|asked NVIDIA for sales records]] that May, and the agencies say NVIDIA added Megaspeed to its own no-sell list in June. Both companies had acted, yet the [[doj-shao|superseding indictment unsealed on December 8]] alleges that efforts to procure servers for Megaspeed and its customers in China continued after Super Micro’s hold. Prosecutors say Shuwei “Sam” Shao financed purchases of NVIDIA-equipped servers and worked through intermediaries with Super Micro co-founder Wally Liaw and former Taiwan general manager Steven Chang, who were charged in March.",
+        "In its [[smci-response|response to the indictment]], Super Micro said it was never a target and that a review it commissioned found its compliance staff acted in good faith. When lawmakers asked how many GPUs Megaspeed and its affiliates had bought, [[cnbc-testimony|CNBC reported that]] Jensen Huang could not give a number. He defended NVIDIA’s compliance and said he understood its review had found no evidence substantiating the allegations about Megaspeed. [[nbc-subpoenas|NBC News reported]] that the Justice Department subpoenaed NVIDIA and cited a source who said the company received the requests as a witness. In an [[abc-shao|interview with ABC News]], U.S. Attorney Jamie McDonald said prosecutors had seen no evidence NVIDIA was complicit in the scheme they charged.",
+        "For NVIDIA, the enforcement risk reaches beyond orders shipped into China. By November 23, the Commerce Department had [[entity-list|added Megaspeed and six other entities]] in three Southeast Asian countries to the Entity List. A separate [[remote-access|November rule]] also ties licenses for some advanced chips to who can use the computing power remotely. A buyer outside China can therefore face restrictions based on whom its data center serves. NVIDIA’s [[q3-commentary|$130 billion quarterly revenue outlook]] already assumes zero data-center compute revenue from China. Its [[q3-tables|October sales table]] nevertheless recorded $11.05 billion from direct customers headquartered in China and Hong Kong, while the earnings commentary put Data Center Hopper shipments into China at $2.4 billion. The figures measure different things, and neither follows the chips from the buyer on the invoice to the company using them. That is the information investors need to work out what the restrictions mean for business booked outside China.",
+        "NVIDIA raised a specific question about its own shipments on December 4. In its [[late-filing|notice to the SEC]], the company said it was reviewing certain shipments of controlled products in Taiwan for compliance with U.S. rules and examining the consequences for its accounts. In the same notice it said that investors should stop relying on earlier conclusions about certain financial-reporting and disclosure controls. NVIDIA said the weaknesses it identified had caused no misstatement of prior financial statements. The amount tied to the Taiwan shipments is still a question for the company to answer."
       ]
     },
     {
       "id": "valuation",
-      "title": "How much growth the price requires",
+      "title": "What the board owes investors",
       "paragraphs": [
-        "The December 8 close of $129.86 implies roughly $3.13 trillion of equity value using the latest point-in-time share count we verified, dated August 21. At that valuation, a reverse cash-flow model with a 10% discount rate and 3% long-run growth requires about 16% annual revenue growth for five years if NVIDIA can turn 35% of revenue into cash flow for equity holders after the cost of stock compensation. At a 25% margin, required growth rises to roughly 24%. Those assumptions show how much the valuation depends on customers taking delivery and paying, and on NVIDIA retaining enough cash after supporting the buildout. [[market-close|December 8 close]]",
-        "NVIDIA’s board reinstated Huang on November 22 while its investigation continued. The board should disclose how much of the $390 billion in supply commitments is firm, how much equipment revenue from customers it supports has turned into cash and how NVIDIA verifies the destination of controlled products. The company puts a dollar figure on the commitments it makes. It should tell investors what customers have agreed to buy in return. [[ceo-return|NVIDIA’s reinstatement filing]]"
+        "At the [[market-close|December 8 close]], NVIDIA’s shares valued the company at roughly $3.13 trillion. At a 10% discount rate and 3% long-run growth, that price implies about 16% annual revenue growth over five years if 35 cents of every revenue dollar becomes cash flow for shareholders after stock compensation. If that margin is 25 cents, the implied growth rate rises to about 24%. The difference gives investors a reason to care how the company finances its growth. At that price, if NVIDIA keeps less cash from each sale after financing the buildout, it has to make more sales to justify the same valuation.",
+        "In Ohio, NVIDIA’s signature unlocked a lease, power and a route to market for its chips. Shareholders can read the amount NVIDIA put behind that project. Across the rest of the business, they should be able to see how much equipment customers have firmly ordered, how much cash NVIDIA has collected from the buyers it finances, and how the company verifies who ends up using the machines. The board that [[ceo-return|returned Huang to the chief executive’s office]] should put those answers in the filings."
       ]
     }
   ],
@@ -133,61 +129,13 @@ export default {
     }
   ],
   "sources": {
-    "late-filing": {
-      "title": "NVIDIA’s Q3 FY27 late-filing notice",
-      "publisher": "NVIDIA / SEC",
-      "date": "2026-12-04",
-      "kind": "Company filing",
-      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
-      "summary": "NVIDIA describes its investigation, material weaknesses and review of certain shipments of controlled products in Taiwan."
-    },
-    "cnbc-delay": {
-      "title": "Nvidia delays its quarterly filing",
-      "publisher": "CNBC",
-      "date": "2026-12-04",
-      "kind": "Reporting",
-      "url": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html",
-      "summary": "Coverage of the late filing and the internal investigation, including NVIDIA’s disclosures about former sales chief Ajay Puri."
-    },
-    "q3-commentary": {
-      "title": "NVIDIA Q3 FY27 CFO commentary",
-      "publisher": "NVIDIA / SEC",
-      "date": "2026-11-17",
-      "kind": "Unaudited earnings exhibit",
-      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27cfocommentary.htm",
-      "summary": "The earnings exhibit details supply commitments, guarantees, neocloud conditions, receivables and the fourth-quarter outlook."
-    },
-    "july-10q": {
-      "title": "NVIDIA Q2 FY27 Form 10-Q",
+    "ohio-guarantee-form": {
+      "title": "Form of guarantee for the PORTS Technology Campus",
       "publisher": "NVIDIA / SEC",
       "date": "2026-08-26",
-      "kind": "Company filing",
-      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm",
-      "summary": "The notes describe deferred revenue, customer advances, supply flexibility and extended payment terms."
-    },
-    "openai-letter": {
-      "title": "OpenAI and NVIDIA announce a 10 GW letter of intent",
-      "publisher": "OpenAI and NVIDIA",
-      "date": "2025-09-22",
-      "kind": "Company statement",
-      "url": "https://investor.nvidia.com/news/press-release-details/2025/OpenAI-and-NVIDIA-Announce-Strategic-Partnership-to-Deploy-10-Gigawatts-of-NVIDIA-Systems/",
-      "summary": "NVIDIA announced its intent to invest up to $100 billion in total, with investment planned in stages as capacity was deployed."
-    },
-    "openai-february": {
-      "title": "OpenAI’s February funding and infrastructure announcement",
-      "publisher": "OpenAI",
-      "date": "2026-02-27",
-      "kind": "Company statement",
-      "url": "https://openai.com/index/scaling-ai-for-everyone/",
-      "summary": "OpenAI announced $30 billion of NVIDIA investment and described 5 GW of training and inference capacity on Rubin systems."
-    },
-    "openai-ohio": {
-      "title": "OpenAI joins the PORTS-Pike project",
-      "publisher": "OpenAI",
-      "date": "2026-08-17",
-      "kind": "Company statement",
-      "url": "https://openai.com/index/openai-joins-ports-pike-project/",
-      "summary": "OpenAI describes the planned Ohio campus and when its first 800 MW is expected to become available."
+      "kind": "Contract exhibit",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda2027q2ex101.htm",
+      "summary": "The recitals make the lease, power purchase and transmission agreements conditional on delivery of NVIDIA’s guarantee."
     },
     "ohio-8k": {
       "title": "NVIDIA’s SB Energy guarantee filing",
@@ -197,6 +145,14 @@ export default {
       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000069/nvda-20260817.htm",
       "summary": "The filing describes initial guaranteed capacity, possible expansion and triggers for NVIDIA’s guarantee."
     },
+    "july-10q": {
+      "title": "NVIDIA Q2 FY27 Form 10-Q",
+      "publisher": "NVIDIA / SEC",
+      "date": "2026-08-26",
+      "kind": "Company filing",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm",
+      "summary": "The notes describe deferred revenue, customer advances, supply flexibility and extended payment terms."
+    },
     "reuters-ohio": {
       "title": "NVIDIA to provide a guarantee for OpenAI’s Ohio data center",
       "publisher": "Reuters",
@@ -205,13 +161,13 @@ export default {
       "url": "https://www.reuters.com/business/media-telecom/nvidia-invest-15-billion-sb-energy-under-openai-data-center-deal-2026-08-17/",
       "summary": "Reuters covers the $105 billion initial guarantee cap, the SB Energy equity investment and the wider financing strategy."
     },
-    "ohio-release": {
-      "title": "NVIDIA and SB Energy announce the Ohio transaction",
+    "q3-commentary": {
+      "title": "NVIDIA Q3 FY27 CFO commentary",
       "publisher": "NVIDIA / SEC",
-      "date": "2026-08-17",
-      "kind": "Company statement",
-      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000069/sbeoainvidia-portsrelease.htm",
-      "summary": "The transaction release describes NVIDIA’s planned $1.5 billion investment and the OpenAI facility."
+      "date": "2026-11-17",
+      "kind": "Earnings exhibit",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27cfocommentary.htm",
+      "summary": "The earnings exhibit details supply commitments, guarantees, neocloud conditions, receivables and the fourth-quarter outlook."
     },
     "coreweave-8k": {
       "title": "CoreWeave’s residual-capacity agreement",
@@ -229,29 +185,13 @@ export default {
       "url": "https://www.cnbc.com/2026/11/18/nvidia-neocloud-financing.html",
       "summary": "CNBC reports on the revised commitment language and NVIDIA’s explanation of the timing of its financial support."
     },
-    "doj-shao": {
-      "title": "Superseding indictment in the server diversion case",
-      "publisher": "U.S. Department of Justice",
-      "date": "2026-12-08",
-      "kind": "Government announcement",
-      "url": "https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china",
-      "summary": "The Department of Justice announces the new charge against Shao, sets out its allegations and reports Sun’s guilty plea."
-    },
-    "reuters-shao": {
-      "title": "U.S. alleges Shao worked with Megaspeed",
-      "publisher": "Reuters",
-      "date": "2026-12-08",
-      "kind": "Reporting",
-      "url": "https://www.reuters.com/3fec1b0a85a0/technology/three-people-charged-with-conspiring-divert-nvidia-technology-china-justice-2026-12-08/",
-      "summary": "Reuters reports on the charges, Shao’s business role and the allegations involving Megaspeed."
-    },
-    "doj-commerce": {
-      "title": "Commerce and Justice’s Megaspeed timeline",
-      "publisher": "U.S. Departments of Commerce and Justice",
-      "date": "2026-11-17",
-      "kind": "Government statement",
-      "url": "https://www.justice.gov/opa/pr/joint-statement-department-commerce-and-department-justice-megaspeed-investigation",
-      "summary": "The agencies detail their requests for NVIDIA records and when NVIDIA put Megaspeed on its no-sell list."
+    "openai-ohio": {
+      "title": "OpenAI joins the PORTS-Pike project",
+      "publisher": "OpenAI",
+      "date": "2026-08-17",
+      "kind": "Company statement",
+      "url": "https://openai.com/index/openai-joins-ports-pike-project/",
+      "summary": "OpenAI describes the planned Ohio campus and when its first 800 MW is expected to become available."
     },
     "smci-response": {
       "title": "Super Micro responds to the superseding indictment",
@@ -261,29 +201,21 @@ export default {
       "url": "https://www.supermicro.com/en/pressreleases/supermicro-issues-statement-us-department-justice-superseding-indictment",
       "summary": "Super Micro says it blocked Megaspeed and describes the findings of the compliance review it commissioned."
     },
-    "abc-shao": {
-      "title": "U.S. attorney discusses the case against Shao",
-      "publisher": "ABC News",
+    "doj-commerce": {
+      "title": "Commerce and Justice’s Megaspeed timeline",
+      "publisher": "U.S. Departments of Commerce and Justice",
+      "date": "2026-11-17",
+      "kind": "Government statement",
+      "url": "https://www.justice.gov/opa/pr/joint-statement-department-commerce-and-department-justice-megaspeed-investigation",
+      "summary": "The agencies detail their requests for NVIDIA records and when NVIDIA put Megaspeed on its no-sell list."
+    },
+    "doj-shao": {
+      "title": "Superseding indictment in the server diversion case",
+      "publisher": "U.S. Department of Justice",
       "date": "2026-12-08",
-      "kind": "Reporting and interview",
-      "url": "https://abcnews.com/US/3-charged-federal-prosecutors-allegedly-diverting-nvidia-tech/story?id=138757715",
-      "summary": "U.S. Attorney Jamie McDonald explains the scope of the allegations and says his office has seen no evidence NVIDIA was complicit in the charged scheme."
-    },
-    "entity-list": {
-      "title": "BIS adds Megaspeed and six other entities",
-      "publisher": "Federal Register",
-      "date": "2026-11-25",
-      "kind": "Final rule",
-      "url": "https://www.federalregister.gov/documents/2026/11/25/2026-23999/additions-to-the-entity-list",
-      "summary": "The rule adds seven entities with a presumption of denial for license review, effective November 23."
-    },
-    "reuters-singapore": {
-      "title": "Singapore continues its own Megaspeed investigation",
-      "publisher": "Reuters",
-      "date": "2026-11-24",
-      "kind": "Reporting",
-      "url": "https://www.reuters.com/5f374b32b07b/world/singapore-investigating-nvidia-linked-megaspeed-after-us-blacklisting-2026-11-24/",
-      "summary": "Prime Minister Lawrence Wong tells reporters that Singapore’s investigation will continue."
+      "kind": "Government announcement",
+      "url": "https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china",
+      "summary": "The Department of Justice announces the new charge against Shao, sets out its allegations and reports Sun’s guilty plea."
     },
     "cnbc-testimony": {
       "title": "Jensen Huang’s congressional testimony on Megaspeed",
@@ -301,21 +233,21 @@ export default {
       "url": "https://www.nbcnews.com/business/corporations/justice-huang-nvidia-subpoenas-megaspeed-rcna612280",
       "summary": "NBC reports on subpoenas and quotes a source describing NVIDIA as a witness in the investigation."
     },
-    "reuters-sec": {
-      "title": "Reuters reports SEC scrutiny of NVIDIA’s accounting",
-      "publisher": "Reuters",
-      "date": "2026-11-20",
-      "kind": "Reporting",
-      "url": "https://www.reuters.com/5f374b32b07b/world/us-secs-nvidia-probe-is-examining-potential-accounting-issues-sources-say-2026-11-20/",
-      "summary": "Reuters cites two people briefed on the matter about the scope of an SEC inquiry."
+    "abc-shao": {
+      "title": "U.S. attorney discusses the case against Shao",
+      "publisher": "ABC News",
+      "date": "2026-12-08",
+      "kind": "Reporting and interview",
+      "url": "https://abcnews.com/US/3-charged-federal-prosecutors-allegedly-diverting-nvidia-tech/story?id=138757715",
+      "summary": "U.S. Attorney Jamie McDonald explains the scope of the allegations and says his office has seen no evidence NVIDIA was complicit in the charged scheme."
     },
-    "january-rule": {
-      "title": "January advanced-computing license review rule",
+    "entity-list": {
+      "title": "BIS adds Megaspeed and six other entities",
       "publisher": "Federal Register",
-      "date": "2026-01-15",
+      "date": "2026-11-25",
       "kind": "Final rule",
-      "url": "https://www.federalregister.gov/documents/2026/01/15/2026-00789/revision-to-license-review-policy-for-advanced-computing-commodities",
-      "summary": "BIS moves some H200-class sales for China and Macau to case-by-case license review, subject to conditions."
+      "url": "https://www.federalregister.gov/documents/2026/11/25/2026-23999/additions-to-the-entity-list",
+      "summary": "The rule adds seven entities with a presumption of denial for license review, effective November 23."
     },
     "remote-access": {
       "title": "November advanced-computing remote-access rule",
@@ -329,9 +261,17 @@ export default {
       "title": "NVIDIA Q3 FY27 supplemental financial tables",
       "publisher": "NVIDIA / SEC",
       "date": "2026-11-17",
-      "kind": "Unaudited earnings exhibit",
+      "kind": "Earnings exhibit",
       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/supplementalfinancialinfor.htm",
       "summary": "NVIDIA’s supplemental schedules give revenue by the headquarters of its direct customers and report cash flows."
+    },
+    "late-filing": {
+      "title": "NVIDIA’s Q3 FY27 late-filing notice",
+      "publisher": "NVIDIA / SEC",
+      "date": "2026-12-04",
+      "kind": "Company filing",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
+      "summary": "NVIDIA describes its investigation, material weaknesses and review of certain shipments of controlled products in Taiwan."
     },
     "market-close": {
       "title": "December 8 market wrap",
