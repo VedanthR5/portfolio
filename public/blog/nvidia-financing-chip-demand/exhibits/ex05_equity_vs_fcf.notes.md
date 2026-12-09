@@ -1,0 +1,6 @@
+# Exhibit 5 — Equity purchases vs free cash flow
+
+- FCF follows NVIDIA's definition: operating cash flow − purchases of PP&E and intangibles − principal payments on PP&E and intangibles. The computed FY25 ($60.724bn) and FY26 ($96.575bn) values match NVIDIA's reconciliation in the Q4 FY26 press release exactly (accession 0001045810-26-000019). Evidence class 1.
+- **Definition break.** FY24–FY26 purchases use `us-gaap:PaymentsToAcquireEquitySecuritiesFvNi`. Q1 FY27 split the line into non-marketable securities and a combined marketable debt-and-equity line that cannot be separated. From Q2 FY27, `nvda:PaymentsToAcquireEquitySecurities` covers marketable and non-marketable equity; on that basis, 6M FY26 was recast from $0.995bn to $1.245bn. FY27 is therefore not strictly comparable with earlier years. The difference is small relative to the jump.
+- FY27 9M: purchases $58.1bn and FCF $113.672bn, from the Q3 FY27 cash-flow statement and earnings release. Net of $9.493bn of sale proceeds, the ratio is 43%.
+- A high ratio shows where NVIDIA's cash is going. Several investees are also customers or capacity partners. Whether any investment funds purchases of NVIDIA products is a hypothesis (class 6) and is not tested here. It is not evidence of round-tripping without proof of the accounting treatment.

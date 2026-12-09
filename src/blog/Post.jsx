@@ -23,6 +23,7 @@ function Article({ post, article }) {
   const articleRef = useRef(null);
   const [active, setActive] = useState(article.sections[0]?.id);
   const [focusMode, setFocusMode] = useState(false);
+  const [showClip, setShowClip] = useState(false);
   const readingLayout = useRef(null);
   const readingPosition = useRef(null);
   const { scrollYProgress } = useScroll({ target: articleRef, offset: ["start start", "end end"] });
@@ -60,6 +61,7 @@ function Article({ post, article }) {
   function toggleFocusMode() {
     readingPosition.current = readingLayout.current?.getBoundingClientRect().top ?? null;
     setFocusMode((value) => !value);
+    setShowClip(false);
   }
   const sourcesLabel = `${String(article.sections.length + 1).padStart(2, "0")} / Sources & further reading`;
   const contents = <>{article.sections.map((section) => <a key={section.id} href={`#${section.id}`} aria-current={active === section.id ? "location" : undefined}>{section.title}</a>)}<a href="#sources" aria-current={active === "sources" ? "location" : undefined}>{sourcesLabel}</a></>;
@@ -72,7 +74,19 @@ function Article({ post, article }) {
       <h1>{post.title}</h1><p className="post-subtitle">{post.subtitle}</p>
       <div className="post-byline"><span>Vedanth Ramanathan</span><time dateTime={post.date}>{formatDate(post.date)}</time><span>{Math.max(1, Math.ceil(wordCount / 220))} min read</span></div>
     </Reveal>
-    <Reveal className="post-art"><ArticleCover cover={post.cover} priority /></Reveal>
+    <Reveal className="post-art">
+      {article.clip ? <figure className="article-clip">
+        <button type="button" onClick={() => setShowClip((value) => !value)} className="article-clip-trigger"
+          aria-expanded={showClip} aria-controls="article-clip-player">
+          {!showClip && <img src={post.cover.src} alt="" width={post.cover.width} height={post.cover.height} />}
+          <span>{showClip ? "Hide clip" : "Watch the clip"}</span>
+        </button>
+        <div id="article-clip-player" hidden={!showClip}>
+          {showClip && <iframe src={article.clip.src} title={article.clip.title} referrerPolicy="no-referrer" allowFullScreen />}
+        </div>
+        <figcaption>{article.clip.description} <a href={article.clip.href}>Watch the original post on X ↗</a></figcaption>
+      </figure> : <ArticleCover cover={post.cover} priority />}
+    </Reveal>
     <div ref={readingLayout} className="reading-layout">
       <aside className="reading-rail"><nav aria-label="Article contents"><span className="eyebrow">ON THIS PAGE</span>{contents}</nav>
         <div className="reading-tools"><button onClick={toggleFocusMode} aria-pressed={focusMode}>{focusMode ? "Show artwork" : "Focus mode"} <span aria-hidden="true">◉</span></button><ShareArticle post={post} /></div>
@@ -84,9 +98,16 @@ function Article({ post, article }) {
         {article.sections.map((section) => <section key={section.id} id={section.id}>
           <h2 className={article.layout === "essay" ? "sr-only" : undefined}>{article.layout === "essay" ? section.title : <a href={`#${section.id}`}>{section.title}</a>}</h2>
           {section.paragraphs.map((paragraph, index) => <p key={index}><InlineText text={paragraph} sources={article.sources} /></p>)}
+          {section.figures?.map((figure) => <figure key={figure.src} className="article-exhibit">
+            <a href={figure.src}><img src={figure.src} alt={figure.alt} width={figure.width} height={figure.height} loading="lazy" decoding="async" /></a>
+            <figcaption>{figure.caption} <a href={figure.data}>Data CSV</a> · <a href={figure.notes}>Source notes</a></figcaption>
+          </figure>)}
           {section.quote && <blockquote className="article-pullquote"><p>“{section.quote}”</p><footer><Citation source={article.sources[section.quoteSource]}>{section.quoteAttribution || article.sources[section.quoteSource].publisher}</Citation></footer></blockquote>}
         </section>)}
         <section id="sources" className="source-list"><h2>{sourcesLabel}</h2><p>Primary documents and reporting behind this essay. Previews are editorial summaries, not live extracts.</p>
+          {article.resources && <ul className="article-resources" aria-label="Research downloads">
+            {article.resources.map(({ href, label }) => <li key={href}><a href={href} download>{label}</a></li>)}
+          </ul>}
           <ol>{Object.entries(article.sources).map(([id, source], index) => <li key={id}><span className="source-number">{String(index + 1).padStart(2, "0")}</span><div><Citation source={source}>{source.title}</Citation><p>{source.publisher}{source.date && ` · ${formatDate(source.date)}`}</p></div></li>)}</ol>
         </section>
         <footer className="post-end"><span>Vedanth Ramanathan</span><Link to={returnTo}>All articles ↗</Link></footer>

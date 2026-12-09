@@ -53,6 +53,8 @@ Citation markup is `[[sourceKey|visible label]]`, supported in both the lede and
 
 Source dates are optional when the publication date is unknown. Omit the date rather than guessing; known dates use `YYYY-MM-DD`. Article publication dates remain required.
 
+Articles can include an optional `clip` with `title`, `description`, `src` and `href`. The cover remains visible until the reader loads the embed. Use an HTTPS embed URL allowed by the site’s content security policy and link to the original post. Add section exhibits with a `figures` array containing `src`, `alt`, intrinsic `width` and `height`, `caption`, a `data` link and a `notes` link. A post's `resources` array adds downloads using `href` and `label`. The interactive and static renderers share these article fields.
+
 A section can include `quote`, `quoteSource`, and `quoteAttribution` (for example, `Speaker · event`). Verify quotations against the cited document. The sources heading is numbered automatically after the article sections.
 
 For a continuous essay, set `layout: "essay"` on the article. Section headings remain available to assistive technology and the contents navigation, but do not interrupt the visible prose. This layout uses a comfortable body size and a larger pullout quote, retaining the site's existing typeface and palette. Put a quote at the end of the section where it belongs in the reading flow.

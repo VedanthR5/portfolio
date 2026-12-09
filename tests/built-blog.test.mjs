@@ -39,3 +39,29 @@ test("built blog index links directly to every article", async () => {
   const html = await readFile(new URL("../dist/blog/index.html", import.meta.url), "utf8");
   for (const post of posts) assert.ok(html.includes(`href="/blog/${post.slug}"`));
 });
+
+test("the NVIDIA article ships its clip, exhibits and technical appendix", async () => {
+  const post = posts.find(({ slug }) => slug === "nvidia-financing-chip-demand");
+  assert.ok(post, "The NVIDIA article is registered");
+  const { default: article } = await post.load();
+  const html = await readFile(new URL(`../dist/blog/${post.slug}/index.html`, import.meta.url), "utf8");
+  assert.equal(new URL(article.clip.src).origin, "https://platform.twitter.com");
+  assert.ok(html.includes(`src="${post.cover.src}"`));
+  assert.ok(!html.includes("<iframe"), "Static readers do not load X until they choose to watch");
+  assert.ok(html.includes("https://x.com/TheWireStripped/status/1171276306635358211"));
+  const figures = article.sections.flatMap(({ figures = [] }) => figures);
+  assert.equal(figures.length, 5);
+  for (const figure of figures) {
+    assert.ok(html.includes(`src="${figure.src}"`) && html.includes(`href="${figure.data}"`));
+    await readFile(new URL(`../dist${figure.src}`, import.meta.url));
+    await readFile(new URL(`../dist${figure.data}`, import.meta.url));
+  }
+  assert.ok(article.resources.some(({ href }) => href.endsWith("/technical-appendix.md")));
+  for (const { href } of article.resources) {
+    assert.ok(html.includes(`href="${href}"`));
+    await readFile(new URL(`../dist${href}`, import.meta.url));
+  }
+  const redirects = await readFile(new URL("../dist/_redirects", import.meta.url), "utf8");
+  assert.ok(redirects.indexOf("/blogs /blog 301") >= 0);
+  assert.ok(redirects.indexOf("/blogs/* /blog/:splat 301") < redirects.indexOf("/* /index.html 200"));
+});
