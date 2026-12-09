@@ -1,6 +1,21 @@
 // Metadata stays small; article bodies load only when a reader opens a post.
 export const posts = [
   {
+    slug: "nvidia-financing-chip-demand",
+    title: "NVIDIA Is Financing the Market for Its Chips",
+    subtitle: "NVIDIA’s guarantees, its customers’ orders, and the China crackdown.",
+    description: "An investigation into NVIDIA’s $668 billion in commitments and maximum guarantee exposure, the demand it finances, and the export controls putting its sales channels under scrutiny.",
+    date: "2026-12-09",
+    tags: ["AI", "Finance", "Export Controls"],
+    cover: {
+      src: "/blog/nvidia-financing-chip-demand.webp",
+      alt: "Lester Freamon speaking in a scene from The Wire.",
+      width: 480, height: 360,
+      accent: "gold",
+    },
+    load: () => import("./posts/nvidia-financing-chip-demand.js"),
+  },
+  {
     slug: "who-gets-to-decide-what-ai-is-for",
     title: "Who gets to decide what AI is for?",
     subtitle: "Demis Hassabis’s optimism, the dissent within DeepMind, and why learning how AI works cannot wait.",

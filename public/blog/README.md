@@ -11,3 +11,7 @@ Prompt: Refined panoramic 16:9 editorial illustration of the Grand Tetons from J
 ## ai-information-apertures.webp
 
 Prompt: Sophisticated panoramic 16:9 conceptual magazine illustration about knowledge, agency, and information control. Interlocking cobalt architectural planes and apertures, coral and ivory passageways, asymmetric diagonal flow, large clear shapes, matte ink and lithographic texture. Deep navy shadows and restrained periwinkle. No text, labels, people, eyes, brains, robots, circuits, chips, network dots, sci-fi effects, grids, or arrows.
+
+## nvidia-financing-chip-demand.webp
+
+This cover is the original video poster for [The Wire Stripped’s post featuring Lester Freamon](https://x.com/TheWireStripped/status/1171276306635358211), re-encoded as WebP. The share image preserves the frame with side padding. The reader can load the official X embed or follow the link to the original post.

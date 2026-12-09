@@ -1,0 +1,5 @@
+period,purchases,fcf,vintage,definition,ratio
+FY24,0.862,26.947,10-K,us-gaap:PaymentsToAcquireEquitySecuritiesFvNi,0.03198871859576205
+FY25,1.486,60.724,10-K,us-gaap:PaymentsToAcquireEquitySecuritiesFvNi,0.02447137869705553
+FY26,17.502,96.575,10-K,us-gaap:PaymentsToAcquireEquitySecuritiesFvNi,0.18122702562775045
+FY27 9M,58.1,113.672,8-K unaudited,nvda:PaymentsToAcquireEquitySecurities (marketable + non-marketable equity; recast basis),0.5111197128580477
