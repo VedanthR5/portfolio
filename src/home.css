@@ -3,8 +3,8 @@
 /* Dark frame, neutral reading colors, and restrained accents shared with the blog. */
 :root {
   --home-ink: #efede6;
-  --home-body: #c9c9c4;
-  --home-muted: #a1a5b3;
+  --home-body: #dedcd5;
+  --home-muted: #b6b9c4;
   --home-accent: #c1b2ee;
   --home-link: #d0c2ee;
   --home-line: #b6bac323;
@@ -19,6 +19,82 @@
 
 #experience { --home-story: #d4b678; }
 #projects { --home-story: #93b5cb; }
+
+/* Below the hero the page lifts to a softer slate; the hero keeps its deeper
+   navy and fades into it. Home-only, so the blog keeps its own frame. */
+.home-page {
+  --home-ground: #0d101a;
+  background: var(--home-ground);
+  overflow-x: clip;
+}
+
+.home-hero {
+  position: relative;
+  background-color: #050816;
+}
+
+.home-hero::after {
+  content: "";
+  position: absolute;
+  inset: auto 0 0;
+  height: 260px;
+  background: linear-gradient(to bottom, transparent, var(--home-ground));
+  pointer-events: none;
+}
+
+/* The hero's light, carried into each reading section: a corner of the
+   contour lines, lit by a glow that mixes the section's color with the
+   hero's indigo. Warm colors alone turn brown on this ground, so the mix
+   keeps it reading as light. Gradients fade out inside their own boxes,
+   so no edge shows. */
+.home-section:not(#contact)::before,
+.home-section:not(#contact)::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  pointer-events: none;
+}
+
+.home-section:not(#contact) {
+  --home-light: color-mix(in oklch, var(--home-story) 45%, #6366f1);
+}
+
+.home-section:not(#contact)::before {
+  top: -600px;
+  left: -30vw;
+  right: -30vw;
+  height: 1500px;
+  background:
+    radial-gradient(760px 560px at calc(100% - 30vw - 4%) 740px, color-mix(in oklab, var(--home-light) 26%, transparent), transparent),
+    radial-gradient(1400px 700px at 55% 760px, color-mix(in oklab, var(--home-light) 9%, transparent), transparent);
+  mix-blend-mode: screen;
+}
+
+.home-section:not(#contact)::after {
+  top: -40px;
+  right: -22vw;
+  width: 62vw;
+  height: 720px;
+  background: url("./assets/herobg.png") 70% 30% / 1500px auto no-repeat;
+  opacity: 0.6;
+  -webkit-mask-image: radial-gradient(closest-side, #000, transparent);
+  mask-image: radial-gradient(closest-side, #000, transparent);
+}
+
+@media (max-width: 639px) {
+  .home-section:not(#contact)::before {
+    background:
+      radial-gradient(480px 440px at calc(100% - 30vw - 8%) 720px, color-mix(in oklab, var(--home-light) 30%, transparent), transparent),
+      radial-gradient(700px 560px at 50% 760px, color-mix(in oklab, var(--home-light) 10%, transparent), transparent);
+  }
+
+  .home-section:not(#contact)::after {
+    right: -40vw;
+    width: 100vw;
+    height: 520px;
+    opacity: 0.45;
+  }
+}
 
 .hero-byline {
   font-family: var(--editorial-font);
@@ -56,9 +132,9 @@
 .contact-error a,
 .section-aside-link,
 .work-links a {
-  color: var(--home-link);
+  color: var(--home-ink);
   text-decoration: underline;
-  text-decoration-color: rgba(205, 189, 255, 0.35);
+  text-decoration-color: color-mix(in srgb, var(--home-story) 70%, transparent);
   text-underline-offset: 4px;
   transition: color 0.15s ease-out, text-decoration-color 0.15s ease-out;
 }
@@ -70,7 +146,7 @@
 .section-aside-link:hover,
 .work-links a:hover {
   color: #fff;
-  text-decoration-color: currentColor;
+  text-decoration-color: var(--home-story);
 }
 
 .section-aside-link {
@@ -318,7 +394,7 @@
 
 .recognition-note {
   color: var(--home-muted);
-  font-size: 13px;
+  font-size: 14px;
 }
 
 @media (min-width: 900px) {
@@ -380,7 +456,7 @@
 
 .work-when {
   color: var(--home-muted);
-  font-size: 13px;
+  font-size: 14px;
   font-variant-numeric: tabular-nums;
 }
 
@@ -468,7 +544,7 @@
 
 .work-role {
   color: var(--home-muted);
-  font-size: 13px;
+  font-size: 14.5px;
   font-weight: 400;
 }
 
@@ -513,7 +589,7 @@
 
 .work-line {
   max-width: 70ch;
-  margin-top: 4px;
+  margin-top: 8px;
   font-family: var(--editorial-font);
   font-size: 20px;
   line-height: 1.55;
@@ -523,13 +599,62 @@
   display: flex;
   flex-wrap: wrap;
   gap: 4px 18px;
-  margin-top: 8px;
-  font-size: 14px;
+  margin-top: 12px;
+  font-size: 15px;
 }
 
 .work-links a {
   display: inline-block;
   padding: 4px 0;
+}
+
+/* Findings: a short ledger of bugs, ruled in the section's color. */
+.work-findings {
+  max-width: 46rem;
+  margin-top: 12px;
+  border-left: 1px solid var(--home-story);
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.work-findings a {
+  display: grid;
+  gap: 2px;
+  padding: 6px 0 6px 16px;
+  color: var(--home-body);
+  transition: color 0.15s ease-out;
+}
+
+.finding-area {
+  color: var(--home-ink);
+  font-weight: 500;
+}
+
+.finding-issue {
+  color: var(--home-ink);
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+  text-decoration: underline;
+  text-decoration-color: color-mix(in srgb, var(--home-story) 70%, transparent);
+  text-underline-offset: 4px;
+  transition: color 0.15s ease-out, text-decoration-color 0.15s ease-out;
+}
+
+.work-findings a:hover .finding-area,
+.work-findings a:hover .finding-issue {
+  color: #fff;
+}
+
+.work-findings a:hover .finding-issue {
+  text-decoration-color: var(--home-story);
+}
+
+@media (min-width: 720px) {
+  .work-findings a {
+    grid-template-columns: 8rem minmax(0, 1fr) 7.5rem;
+    align-items: baseline;
+    column-gap: 16px;
+  }
 }
 
 .work-detail {
@@ -555,7 +680,7 @@
 .work-place {
   color: var(--home-muted);
   font-family: "Poppins", sans-serif;
-  font-size: 13px;
+  font-size: 14px;
 }
 
 .work-artifact {
@@ -896,7 +1021,7 @@
   .work-org { font-size: 25px; }
   .work-line,.work-detail-inner { font-size: 19px; }
   .work-head { padding-block: 25px; }
-  .work-role { font-size: 12px; }
+  .work-role { font-size: 13.5px; }
 }
 
 @media (min-width: 768px) {

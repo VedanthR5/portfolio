@@ -47,8 +47,8 @@ export default function Home() {
     return () => window.removeEventListener("scroll", remember);
   }, [key]);
 
-  return <>
-          <div className="bg-hero-pattern bg-cover bg-center bg-no-repeat">
+  return <div className="home-page">
+          <div className="home-hero bg-hero-pattern bg-cover bg-center bg-no-repeat">
             <Hero />
           </div>
           <About />
@@ -58,5 +58,5 @@ export default function Home() {
           <div className="home-bookend">
             <Contact />
           </div>
-  </>;
+  </div>;
 }

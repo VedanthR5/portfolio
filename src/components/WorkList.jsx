@@ -50,6 +50,28 @@ const EvidenceLinks = ({ entry }) =>
     </ul>
   );
 
+// Bugs an entry found, each linking to its public report.
+const Findings = ({ entry }) =>
+  entry.findings?.length > 0 && (
+    <ul className="work-findings" aria-label={`Bugs found at ${entry.org}`}>
+      {entry.findings.map((finding) => (
+        <li key={finding.issue}>
+          <a
+            href={finding.href}
+            target="_blank"
+            rel="noopener noreferrer"
+            onClick={() => trackProjectClick(`${entry.org}: issue ${finding.issue}`)}
+          >
+            <span className="finding-area">{finding.area}</span>
+            <span className="finding-bug">{finding.bug}</span>
+            <span className="finding-issue">Issue {finding.issue}</span>
+            <span className="sr-only"> (opens in a new tab)</span>
+          </a>
+        </li>
+      ))}
+    </ul>
+  );
+
 // The organization's mark in the row's rail. If the file ever fails to load,
 // a monogram with the same accessible name takes its place.
 const OrgLogo = ({ logo }) => {
@@ -149,6 +171,7 @@ const WorkItem = ({ entry, isOpen, hasArrived, onToggle }) => {
             )}
           </h3>
           <p className="work-line">{entry.line}</p>
+          <Findings entry={entry} />
           <EvidenceLinks entry={entry} />
         </div>
       </div>
@@ -216,6 +239,14 @@ const entryShape = PropTypes.shape({
   diagram: PropTypes.string,
   image: PropTypes.string,
   featured: PropTypes.bool,
+  findings: PropTypes.arrayOf(
+    PropTypes.shape({
+      area: PropTypes.string.isRequired,
+      bug: PropTypes.string.isRequired,
+      issue: PropTypes.string.isRequired,
+      href: PropTypes.string.isRequired,
+    })
+  ),
   links: PropTypes.arrayOf(
     PropTypes.shape({ label: PropTypes.string.isRequired, href: PropTypes.string.isRequired })
   ).isRequired,
@@ -223,6 +254,7 @@ const entryShape = PropTypes.shape({
 
 OrgLogo.propTypes = { logo: logoShape.isRequired };
 EvidenceLinks.propTypes = { entry: entryShape.isRequired };
+Findings.propTypes = { entry: entryShape.isRequired };
 Artifact.propTypes = { entry: entryShape.isRequired };
 CompactItem.propTypes = { entry: entryShape.isRequired };
 WorkItem.propTypes = {
