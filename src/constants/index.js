@@ -162,13 +162,17 @@ export const experiences = [
     role: "Software security engineering intern",
     when: "May – Aug 2026",
     place: "New York",
-    line: "Built AV1Forge, a closed-loop fuzzing system for AV1 video decoders that autonomous agents can drive. It found a couple of bugs confirmed with AddressSanitizer.",
+    line: "Built AV1Forge, a closed-loop fuzzing system for AV1 video decoders that autonomous agents can drive. It found two integer-overflow bugs in Google's libgav1 decoder that led to out-of-bounds memory access, both fixed in Chrome 156.",
     detail: [
       "Written in Python and Rust. The loop generates AV1 bitstreams, mutates them down to individual OBUs, runs them through decoder harnesses, and feeds sanitizer results back into the next round, with crash triage automated.",
       "The difficult part was the encoder interface: it had to stay backward-compatible across more than 50,000 test cases so agents could drive the loop without breaking earlier work. I pushed for its use in continued agent-driven vulnerability research.",
     ],
     diagram: "fuzz",
-    links: [{ label: "Project Zero", href: "https://projectzero.google" }],
+    links: [
+      { label: "Project Zero", href: "https://projectzero.google" },
+      { label: "Film grain bug report", href: "https://project-zero.issues.chromium.org/issues/560225506" },
+      { label: "Super-resolution bug report", href: "https://project-zero.issues.chromium.org/issues/563848175" },
+    ],
   },
   {
     id: "lei-li-lab",
