@@ -246,12 +246,15 @@ export const projects = [
     org: "GUIDE",
     role: "Diffusion language model research",
     when: "2026",
-    line: "Error-guided masking for diffusion refinement of language model drafts. Paper coming soon.",
+    line: "Error-guided masking for diffusion refinement of language model drafts.",
     detail: [
       "At CMU, I led the research design, built the main refinement pipeline and ran the replication and judge-guided experiments. I worked with Shiva Soundappan and Shyamak Singh.",
       "On held-out GSM8K, GUIDE reached 62.3% accuracy versus 55.0% for SpecRef and broke 26 correct drafts versus 112.",
     ],
-    links: [{ label: "Code", href: "https://github.com/VedanthR5/GUIDE" }],
+    links: [
+      { label: "Paper", href: "https://arxiv.org/abs/2612.16051" },
+      { label: "Code", href: "https://github.com/VedanthR5/GUIDE" },
+    ],
   },
   {
     id: "bustub",
