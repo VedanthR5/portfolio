@@ -3,6 +3,7 @@ import {
   regentsPark600,
   carnegieMellonLogo,
   civicdutyLogo,
+  deShawLogo,
   georgiaTechLogo,
   googleLogo,
   sandiaLogo,
@@ -22,6 +23,7 @@ const logos = {
   },
   // Solid letterforms read heavier than the wordmarks, so this one sits smaller.
   civicduty: { src: civicdutyLogo, width: 174, height: 96, alt: "CivicDuty logo", monogram: "CD", scale: 0.8 },
+  deShaw: { src: deShawLogo, width: 447, height: 94, alt: "D. E. Shaw & Co. logo", monogram: "DES" },
   google: { src: googleLogo, width: 24, height: 24, alt: "Google logo", monogram: "G" },
   sandia: {
     src: sandiaLogo,
@@ -125,6 +127,16 @@ export const honors = [
 // Each entry: `line` is what a skimmer needs; `detail` is for anyone who opens it.
 // Link labels say what the destination is (Paper, Code, Demo, Coverage…).
 export const experiences = [
+  {
+    id: "de-shaw",
+    org: "D. E. Shaw & Co.",
+    logo: logos.deShaw,
+    role: "Quantitative trading intern",
+    when: "Jun – Aug 2027",
+    place: "New York",
+    line: "Incoming, New York.",
+    links: [{ label: "D. E. Shaw", href: "https://www.deshaw.com" }],
+  },
   {
     id: "computational-finance",
     org: "CMU Center for Computational Finance",
